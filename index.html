@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OBSIDIAN // CREATIVE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=JetBrains+Mono:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cursor-dot"></div>
+    <div class="cursor-trail t1"></div>
+    <div class="cursor-trail t2"></div>
+    <div class="cursor-trail t3"></div>
+
+    <div class="noise-overlay"></div>
+    <div class="grid-overlay">
+        <div class="v-line"></div><div class="v-line"></div><div class="v-line"></div>
+    </div>
+
+    <nav class="nav">
+        <div class="logo glitch-hover" data-text="OBS()">OBS()</div>
+        <div class="nav-links">
+            <a href="#" class="glitch-hover" data-text="WORK">WORK</a>
+            <a href="#" class="glitch-hover" data-text="STUDIO">STUDIO</a>
+            <a href="#" class="glitch-hover" data-text="CONTACT">CONTACT</a>
+        </div>
+    </nav>
+
+    <main id="smooth-wrapper">
+        <div id="smooth-content">
+            
+            <section class="hero">
+                <div class="hero-top">
+                    <div class="meta-data fade-up">
+                        <p>[EST. 2024]</p>
+                        <p>LAT: 40.7128N</p>
+                        <p>LONG: 74.0060W</p>
+                    </div>
+                </div>
+                
+                <h1 class="hero-title">
+                    <span class="line d-block"><span class="word">WE</span></span>
+                    <span class="line d-block"><span class="word accent-text glitch-hover" data-text="BREAK">BREAK</span></span>
+                    <span class="line d-block"><span class="word">THE</span></span>
+                    <span class="line d-block"><span class="word right-align">INTERNET</span></span>
+                </h1>
+                
+                <div class="hero-bottom fade-up delay-1">
+                    <p class="hero-sub">Digital Brutalism and Unapologetic Design.</p>
+                    <div class="scroll-circle">
+                        <svg viewBox="0 0 100 100">
+                            <path id="curve" d="M 50 50 m -37 0 a 37 37 0 1 1 74 0 a 37 37 0 1 1 -74 0" fill="none"/>
+                            <text>
+                                <textPath href="#curve">SCROLL DOWN TO EXPLORE • SCROLL DOWN TO EXPLORE • </textPath>
+                            </text>
+                        </svg>
+                        <div class="center-dot"></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="ticker">
+                <div class="ticker-wrap">
+                    <div class="ticker-content">
+                        <span>ANTI-DESIGN.</span>
+                        <span>PURE CODE.</span>
+                        <span>RAW PIXELS.</span>
+                        <span>DISTORTION.</span>
+                    </div>
+                    <div class="ticker-content">
+                        <span>ANTI-DESIGN.</span>
+                        <span>PURE CODE.</span>
+                        <span>RAW PIXELS.</span>
+                        <span>DISTORTION.</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="cases">
+                <div class="case-item case-1">
+                    <div class="case-number">01</div>
+                    <div class="case-image">
+                        <div class="img-inner" style="background-image: url('https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1964&auto=format&fit=crop');"></div>
+                    </div>
+                    <h2 class="case-title glitch-hover" data-text="VOID ARCHITECTURE">VOID ARCHITECTURE</h2>
+                    <div class="tags"><span class="tag">WEBGL</span><span class="tag">THREEJS</span></div>
+                </div>
+                
+                <div class="case-item case-2 reverse">
+                    <div class="case-number">02</div>
+                    <div class="case-image">
+                        <div class="img-inner" style="background-image: url('https://images.unsplash.com/photo-1550684848-fac1c5b4e853?q=80&w=2070&auto=format&fit=crop');"></div>
+                    </div>
+                    <h2 class="case-title glitch-hover" data-text="NEURO LINK">NEURO LINK</h2>
+                    <div class="tags"><span class="tag">BRANDING</span><span class="tag">UI/UX</span></div>
+                </div>
+
+                <div class="case-item case-3">
+                    <div class="case-number">03</div>
+                    <div class="case-image">
+                        <div class="img-inner" style="background-image: url('https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d?q=80&w=1887&auto=format&fit=crop');"></div>
+                    </div>
+                    <h2 class="case-title glitch-hover" data-text="SYNTHESIS">SYNTHESIS</h2>
+                    <div class="tags"><span class="tag">MOTION</span><span class="tag">DIGITAL</span></div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.34/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
